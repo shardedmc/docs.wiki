@@ -1,4 +1,4 @@
-Welcome to the docs wiki!
+Welcome to the ShardedMC Docs, the tutorial for our server!
 
 # Contents
 * nothin
